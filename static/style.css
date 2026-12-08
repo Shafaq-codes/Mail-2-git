@@ -306,7 +306,7 @@ body::before {
   display: flex;
   flex-direction: column;
   gap: 20px;
-  scroll-margin-top: 36px;
+  scroll-margin-top: 48px;
   animation: fadeIn 0.3s ease-out;
 }
 
@@ -584,7 +584,7 @@ body::before {
 
 /* Not Found Card */
 .not-found-section {
-  scroll-margin-top: 36px;
+  scroll-margin-top: 48px;
   animation: fadeIn 0.3s ease-out;
 }
 
