@@ -11,6 +11,16 @@
 
 ---
 
+## 📸 Preview
+
+![mail2git Interface](assets/screenshot.png)
+
+### 🎬 Demo Video
+
+- **[▶ Watch Screen Recording Demo (MP4)](assets/demo.mp4)**
+
+---
+
 ## ✨ Features
 
 - **100% Cryptographic Verification:** Matches public Git commits (`author-email` & `committer-email`) in the global Git graph.
