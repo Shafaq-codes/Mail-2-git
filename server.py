@@ -8,7 +8,7 @@ from typing import Optional, List, Dict, Any
 import httpx
 from fastapi import FastAPI, Query, HTTPException, Header
 from fastapi.staticfiles import StaticFiles
-from fastapi.responses import FileResponse, JSONResponse
+from fastapi.responses import FileResponse, JSONResponse, PlainTextResponse, Response
 import uvicorn
 
 # Load environment variables if .env is present
@@ -307,6 +307,36 @@ app.mount("/static", StaticFiles(directory=str(STATIC_DIR)), name="static")
 @app.get("/")
 async def serve_index():
     return FileResponse(str(STATIC_DIR / "index.html"))
+
+@app.get("/googlef5e3d749bf153eaf.html", include_in_schema=False)
+async def google_site_verification():
+    return PlainTextResponse("google-site-verification: googlef5e3d749bf153eaf.html")
+
+@app.get("/robots.txt", include_in_schema=False)
+async def robots_txt():
+    content = (
+        "User-agent: *\n"
+        "Allow: /\n"
+        "Disallow: /api/\n"
+        "Disallow: /shafaq\n"
+        "Disallow: /shafaq.html\n\n"
+        "Sitemap: https://mail2git.vercel.app/sitemap.xml\n"
+    )
+    return PlainTextResponse(content)
+
+@app.get("/sitemap.xml", include_in_schema=False)
+async def sitemap_xml():
+    content = (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        "  <url>\n"
+        "    <loc>https://mail2git.vercel.app/</loc>\n"
+        "    <changefreq>weekly</changefreq>\n"
+        "    <priority>1.0</priority>\n"
+        "  </url>\n"
+        "</urlset>\n"
+    )
+    return Response(content=content, media_type="application/xml")
 
 # Operational telemetry and diagnostics
 try:
