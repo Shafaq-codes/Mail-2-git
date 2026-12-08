@@ -15,9 +15,11 @@
 
 ![mail2git Interface](assets/screenshot.png)
 
-### 🎬 Demo Video
+### 🎬 Demo
 
-- **[▶ Watch Screen Recording Demo (MP4)](assets/demo.mp4)**
+![mail2git Demo](assets/demo.gif)
+
+- **[▶ Download / Watch Full HD Demo (MP4)](assets/demo.mp4)**
 
 ---
 
