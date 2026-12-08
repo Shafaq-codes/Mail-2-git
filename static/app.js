@@ -52,7 +52,9 @@ document.addEventListener("DOMContentLoaded", () => {
         renderResults(data);
       } else {
         notFoundSection.classList.remove("hidden");
-        notFoundSection.scrollIntoView({ behavior: "smooth", block: "start" });
+        requestAnimationFrame(() => {
+          notFoundSection.scrollIntoView({ behavior: "smooth", block: "start" });
+        });
       }
     } catch (err) {
       console.error(err);
@@ -150,7 +152,9 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // Show Results
     resultsSection.classList.remove("hidden");
-    resultsSection.scrollIntoView({ behavior: "smooth", block: "start" });
+    requestAnimationFrame(() => {
+      resultsSection.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
   }
 
   // Toast Helper
