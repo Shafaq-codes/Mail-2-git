@@ -162,7 +162,7 @@ body::before {
 /* Hero Section */
 .hero-section {
   text-align: center;
-  margin-bottom: 32px;
+  margin-bottom: 60px;
 }
 
 .hero-title {
@@ -306,7 +306,7 @@ body::before {
   display: flex;
   flex-direction: column;
   gap: 20px;
-  scroll-margin-top: 48px;
+  scroll-margin-top: 40px;
   animation: fadeIn 0.3s ease-out;
 }
 
@@ -584,7 +584,7 @@ body::before {
 
 /* Not Found Card */
 .not-found-section {
-  scroll-margin-top: 48px;
+  scroll-margin-top: 40px;
   animation: fadeIn 0.3s ease-out;
 }
 
