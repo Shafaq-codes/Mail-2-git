@@ -38,3 +38,6 @@ Thumbs.db
 # Vercel Deployment Cache
 .vercel/
 .vercel
+
+# Separate Sub-project (git2mail)
+git2mail/
