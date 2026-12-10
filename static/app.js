@@ -1,5 +1,11 @@
 // mail2git Frontend Application Logic
 document.addEventListener("DOMContentLoaded", () => {
+  const switchBtn = document.getElementById("switch-site-btn");
+  if (switchBtn) {
+    const isLocal = ["localhost", "127.0.0.1"].includes(window.location.hostname);
+    switchBtn.href = isLocal ? "http://127.0.0.1:3001" : "https://git2mail.vercel.app";
+  }
+
   // Elements
   const searchForm = document.getElementById("search-form");
   const emailInput = document.getElementById("email-input");
